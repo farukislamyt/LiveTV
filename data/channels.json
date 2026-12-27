@@ -56,13 +56,6 @@
     "url": "https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8"
   },
   {
-    "name": "2GB (1080p)",
-    "tvg_id": "2GB.au@SD",
-    "logo": "https://i.ibb.co/jwM8DFG/2GB-1.png",
-    "category": "News",
-    "url": "https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8"
-  },
-  {
     "name": "2M (576p)",
     "tvg_id": "2M.ma@SD",
     "logo": "https://i.imgur.com/PJYTfHi.png",
@@ -187,13 +180,6 @@
     "logo": "https://i.imgur.com/mml9lI2.png",
     "category": "Religious",
     "url": "https://3abn.bozztv.com/3abn/3abn_uganda_live/index.m3u8"
-  },
-  {
-    "name": "3AW (1080p)",
-    "tvg_id": "3AW.au@SD",
-    "logo": "https://i.imgur.com/Z4MdB0S.png",
-    "category": "News",
-    "url": "https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8"
   },
   {
     "name": "3Cat Cameres del temps (1080p)",
@@ -432,13 +418,6 @@
     "logo": "https://i.imgur.com/mSn7ACs.png",
     "category": "General",
     "url": "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8"
-  },
-  {
-    "name": "6PR (1080p)",
-    "tvg_id": "6PR.au@SD",
-    "logo": "https://i.imgur.com/Q9iCxg1.png",
-    "category": "News",
-    "url": "https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8"
   },
   {
     "name": "6ter (720p)",
@@ -698,13 +677,6 @@
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9XM/images/LOGO_HD/image.png",
     "category": "Music",
     "url": "https://wiselp.wiseplayout.com/9XM/master.m3u8"
-  },
-  {
-    "name": "10 Bold (1080p)",
-    "tvg_id": "10Bold.au@Sydney",
-    "logo": "https://i.imgur.com/2xglh33.png",
-    "category": "Lifestyle;Relax",
-    "url": "https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8"
   },
   {
     "name": "10 TV (720p)",
@@ -3374,6 +3346,13 @@
     "url": "http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8"
   },
   {
+    "name": "Al Insen TV (576p)",
+    "tvg_id": "AlInsenTV.tn@SD",
+    "logo": "https://i.imgur.com/Hkdwoe8.png",
+    "category": "Religious",
+    "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/alinsen/index.m3u8"
+  },
+  {
     "name": "Al Iraqia (1080p)",
     "tvg_id": "AlIraqia.iq@SD",
     "logo": "https://i.imgur.com/8qQouTW.jpg",
@@ -4604,6 +4583,13 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
     "category": "Movies",
     "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8"
+  },
+  {
+    "name": "AMC Europe Romania (576i)",
+    "tvg_id": "AMCEurope.uk@Romania",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+    "category": "Movies",
+    "url": "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8"
   },
   {
     "name": "AMC Europe Spain (1080p)",
@@ -5976,6 +5962,13 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png",
     "category": "Education",
     "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
+  },
+  {
+    "name": "like Gecko) Verslon/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36\" group-title=\"Education\",ARD-alpha HD (576p) [Geo-blocked]",
+    "tvg_id": "ARDalpha.de@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png",
+    "category": "Education",
+    "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8"
   },
   {
     "name": "ARDB TV (1080p) [Not 24/7]",
@@ -7735,6 +7728,13 @@
     "url": "http://168.196.127.137:6001/play/a06j/index.m3u8"
   },
   {
+    "name": "BabyTV (576p)",
+    "tvg_id": "BabyTV.uk@UK",
+    "logo": "https://i.imgur.com/4BDJ5FT.png",
+    "category": "Kids",
+    "url": "http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8"
+  },
+  {
     "name": "BabyTV Latin America (1080p)",
     "tvg_id": "BabyTV.uk@LatinAmerica",
     "logo": "https://i.imgur.com/4BDJ5FT.png",
@@ -7915,6 +7915,13 @@
     "logo": "https://balatontelevizio.hu/wp-content/uploads/2020/05/balaton_tv_logo.png",
     "category": "Undefined",
     "url": "https://stream.iptvservice.eu/hls/balatontv.m3u8"
+  },
+  {
+    "name": "Balcan Music TV (576i)",
+    "tvg_id": "BalcanMusicTV.ro@HD",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d4/Balcan_Music_TV.svg/revision/latest?cb=20220815201215",
+    "category": "Music",
+    "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/balkmus/usergenko4x0g.m3u8"
   },
   {
     "name": "Balchi TV (1080p)",
@@ -8286,6 +8293,13 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
     "category": "Documentary",
     "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8"
+  },
+  {
+    "name": "BBC Earth Romania (576i)",
+    "tvg_id": "BBCEarth.uk@Romania",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
+    "category": "Documentary",
+    "url": "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm"
   },
   {
     "name": "BBC Earth US (1080p)",
@@ -14350,6 +14364,13 @@
     "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8"
   },
   {
+    "name": "Cartoonito MENA Turkiye (1080p)",
+    "tvg_id": "CartoonitoMENA.uk@Turkiye",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+    "category": "Animation;Kids",
+    "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/cartoonito_hd/index.m3u8"
+  },
+  {
     "name": "Cartoonito Western Europe Norway (720p)",
     "tvg_id": "CartoonitoWesternEurope.uk@Norway",
     "logo": "https://i.imgur.com/9MrzLb1.png",
@@ -16261,6 +16282,13 @@
     "url": "http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8"
   },
   {
+    "name": "Christmas Magic (720p)",
+    "tvg_id": "ChristmasMagic.ro@SD",
+    "logo": "https://assets.antenaplay.ro/2026/11/26/oefLYSiJ1WU7E06MZBin.png",
+    "category": "Movies",
+    "url": "https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8"
+  },
+  {
     "name": "Chroma TV (480p)",
     "tvg_id": "ChromaTV.br@SD",
     "logo": "https://i.imgur.com/SnaIMgj.png",
@@ -18037,6 +18065,13 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
     "category": "Comedy",
     "url": "http://team-tv.co:81/comedy/index.m3u8"
+  },
+  {
+    "name": "Comedy Central (Poland) (720p)",
+    "tvg_id": "ComedyCentral.pl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
+    "category": "Comedy",
+    "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/comedy_central_fhd/index.m3u8"
   },
   {
     "name": "Comedy Central (Sweden)",
@@ -20776,6 +20811,13 @@
     "url": "http://edge02.cdn.omxx.net/live/no/no/discovery/discovery_channel_hd/index.m3u8"
   },
   {
+    "name": "Discovery Channel (Romania) (576i)",
+    "tvg_id": "DiscoveryChannel.ro@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+    "category": "Entertainment",
+    "url": "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8"
+  },
+  {
     "name": "Discovery Channel (United Kingdom) (720p)",
     "tvg_id": "DiscoveryChannel.uk@UK",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2401.png",
@@ -21187,6 +21229,13 @@
     "logo": "https://i.imgur.com/fGAaBAs.png",
     "category": "General",
     "url": "http://ms2.mx-cd.net/tv/Omroep_Helmond.smil/chunklist.m3u8"
+  },
+  {
+    "name": "Diva SD (576i)",
+    "tvg_id": "Diva.ro@SD",
+    "logo": "https://i.imgur.com/bgBZgW0.png",
+    "category": "Entertainment",
+    "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8"
   },
   {
     "name": "Divinity (720p)",
@@ -21964,27 +22013,6 @@
     "logo": "https://i.imgur.com/OSvegAq.png",
     "category": "General",
     "url": "https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/playlist.m3u8"
-  },
-  {
-    "name": "DTV Den Bosch (1080p)",
-    "tvg_id": "DTVDenBosch.nl@SD",
-    "logo": "https://i.imgur.com/aFBNbsy.png",
-    "category": "General",
-    "url": "https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&protocol=https&service=wowza&type=live"
-  },
-  {
-    "name": "DTV Maashorst (1080p)",
-    "tvg_id": "DTVMaashorst.nl@SD",
-    "logo": "https://i.imgur.com/5WaCCAC.png",
-    "category": "General",
-    "url": "https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv3&output=playlist.m3u8&protocol=https&service=wowza&type=live"
-  },
-  {
-    "name": "DTV Oss & Bernheze (1080p)",
-    "tvg_id": "DTVOssBernheze.nl@SD",
-    "logo": "https://i.imgur.com/JL1f9Tx.png",
-    "category": "General",
-    "url": "https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv1&output=playlist.m3u8&protocol=https&service=wowza&type=live"
   },
   {
     "name": "DTV-8 [Geo-blocked]",
@@ -22995,11 +23023,11 @@
     "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8"
   },
   {
-    "name": "El Watania 2 (1080p)",
+    "name": "El Watania 2 (1080i)",
     "tvg_id": "ElWatania2.tn@SD",
     "logo": "https://i.imgur.com/kgkrD3V.png",
     "category": "General",
-    "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR"
+    "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8"
   },
   {
     "name": "El-Heddaf TV (1080p)",
@@ -24409,13 +24437,6 @@
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8"
   },
   {
-    "name": "Eurosport 1 Polska (1080p)",
-    "tvg_id": "Eurosport1Polska.pl@SD",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/e/e7/Eurosport_1_2022.svg/revision/latest?cb=20220806090310",
-    "category": "Sports",
-    "url": "http://57.128.210.196:8080/264/index.m3u8"
-  },
-  {
     "name": "Eurosport 2 (1080p)",
     "tvg_id": "Eurosport2.fr@France",
     "logo": "https://i.imgur.com/f56dHgR.png",
@@ -24491,13 +24512,6 @@
     "logo": "https://i.imgur.com/f56dHgR.png",
     "category": "Sports",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8"
-  },
-  {
-    "name": "Eurosport 2 Polska (1080p)",
-    "tvg_id": "Eurosport2Polska.pl@SD",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/1/16/Eurosport_2_2022.svg/revision/latest?cb=20220417183127",
-    "category": "Sports",
-    "url": "http://57.128.210.196:8080/263/index.m3u8"
   },
   {
     "name": " like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Sports\",Eurosport 4K Czechia",
@@ -26707,7 +26721,7 @@
   {
     "name": "Freeform West (480p)",
     "tvg_id": "Freeform.us@West",
-    "logo": "https://i.ibb.co/qYtLJt8Q/IMG-2280.png",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Freeform_2022_pink.svg/1920px-Freeform_2022_pink.svg.png",
     "category": "Family",
     "url": "http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8"
   },
@@ -28000,6 +28014,13 @@
     "url": "https://online.godstands.tv:5443/WebRTCApp/streams/UrduStreaming.m3u8"
   },
   {
+    "name": "GOD TV (1080p)",
+    "tvg_id": "GODTV.uk@UKEurope",
+    "logo": "https://i.imgur.com/hW4g2oe.png",
+    "category": "Religious",
+    "url": "https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8"
+  },
+  {
     "name": "GOD TV Asia (576p)",
     "tvg_id": "GODTV.uk@Asia",
     "logo": "https://i.imgur.com/hW4g2oe.png",
@@ -28588,7 +28609,7 @@
     "url": "https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8"
   },
   {
-    "name": "Guangdong Satellite TV",
+    "name": "Guangdong Satellite TV [Not 24/7]",
     "tvg_id": "GuangdongSatelliteTV.cn@SD",
     "logo": "https://parco-zh.github.io/demo/guangdong.jpg",
     "category": "Undefined",
@@ -28889,7 +28910,7 @@
     "url": "https://cdn.haititivi.com/website/haitinews/index.m3u8"
   },
   {
-    "name": "Hakka TV",
+    "name": "Hakka TV [Not 24/7]",
     "tvg_id": "HakkaTV.tw@SD",
     "logo": "https://i.imgur.com/1CdGSbU.png",
     "category": "Culture",
@@ -29216,6 +29237,13 @@
     "logo": "https://i.imgur.com/JiWBsLQ.png",
     "category": "Movies;Series",
     "url": "http://141.94.193.53/HBO2_HD/index.m3u8"
+  },
+  {
+    "name": "HBO 2 Latin America (720p)",
+    "tvg_id": "HBO2LatinAmerica.us@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
+    "category": "Movies;Series",
+    "url": "https://streaming.onnethn.com/HBO2/playlist.m3u8"
   },
   {
     "name": "HBO 2 Latin America HD (1080p)",
@@ -31556,6 +31584,13 @@
     "url": "http://live.imamhossaintv.com/live/ih6.m3u8"
   },
   {
+    "name": "IMAMHUSSEINTV1 (1080p)",
+    "tvg_id": "IMAMHUSSEINTV1.ir@HD",
+    "logo": "https://live.imamhussein.tv/streamassest/images/1.png",
+    "category": "Religious",
+    "url": "http://fa.imamhossaintv.com/live/ih1.m3u8"
+  },
+  {
     "name": "Iman TV (480p)",
     "tvg_id": "ImanTV.us@SD",
     "logo": "https://i.imgur.com/Vo6cEYi.png",
@@ -33070,7 +33105,7 @@
   {
     "name": "Jewish Life Television (1080p)",
     "tvg_id": "JewishLifeTelevision.us@SD",
-    "logo": "https://yt3.googleusercontent.com/i6ETvgNzA8vvGCo-Ih6eo2XZUwz2VVMnstLyNZVXBlwa4uOeUIEl-3tzphB8phJaibe-FPQ5Fw=s512-c-k-c0x00ffffff-no-rj",
+    "logo": "https://i.imgur.com/0eFt69c.png",
     "category": "Culture;Religious",
     "url": "https://jlt-jltv-strimm.otteravision.com/jlt/jltv/jltv.m3u8"
   },
@@ -34615,6 +34650,13 @@
     "url": "https://cdn.pishow.tv/ott/live/1473/master.m3u8"
   },
   {
+    "name": "KICC TV (1080p)",
+    "tvg_id": "KICCTV.uk@SD",
+    "logo": "https://i.imgur.com/4kU1VNx.png",
+    "category": "Religious",
+    "url": "https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8"
+  },
+  {
     "name": "Kidoodle.TV (1080p)",
     "tvg_id": "KidoodleTV.ca@SD",
     "logo": "https://i.imgur.com/MaFtbM5.png",
@@ -35173,6 +35215,13 @@
     "logo": "https://i.imgur.com/bdJnQ1W.png",
     "category": "General",
     "url": "https://eu1.streams.gr:8081/kostv/index.m3u8"
+  },
+  {
+    "name": "Koza TV",
+    "tvg_id": "KozaTV.tr@SD",
+    "logo": "https://i.imgur.com/jeFTUGp.png",
+    "category": "Undefined",
+    "url": "https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8"
   },
   {
     "name": "Kozoom TV (1080p)",
@@ -41027,13 +41076,6 @@
     "url": "http://live.greektv.ca/hls1/greektv.m3u8"
   },
   {
-    "name": "Monumental TV (1080p)",
-    "tvg_id": "MonumentalTV.py@SD",
-    "logo": "https://i.imgur.com/kEcOYML.png",
-    "category": "General",
-    "url": "https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_alta/playlist.m3u8?admin=tvaccion"
-  },
-  {
     "name": "Moon TV (576p)",
     "tvg_id": "MoonTV.in@SD",
     "logo": "https://i.imgur.com/3l25EZI.png",
@@ -41669,6 +41711,13 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
     "category": "Entertainment",
     "url": "http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun"
+  },
+  {
+    "name": "MTV (Poland) (1080p)",
+    "tvg_id": "MTV.pl@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+    "category": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/pl/pl/mtv/mtv_polska_hd/index.m3u8"
   },
   {
     "name": "MTV (United Kingdom) (720p)",
@@ -43855,6 +43904,13 @@
     "url": "http://23.237.104.106:8080/USA_NESN/index.m3u8"
   },
   {
+    "name": "Nessma El Jadida (720p)",
+    "tvg_id": "NessmaElJadida.tn@SD",
+    "logo": "https://i.imgur.com/66CJtdz.png",
+    "category": "General",
+    "url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8"
+  },
+  {
     "name": "NET [Geo-blocked]",
     "tvg_id": "NET.mt@SD",
     "logo": "https://i.imgur.com/K4Uve1n.png",
@@ -44238,6 +44294,27 @@
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS24_MPCG/images/LOGO_HD/image.png",
     "category": "News",
     "url": "https://fta.ektv.in/live/303/master.m3u8"
+  },
+  {
+    "name": "News24 Online Livestream 1 (540p) [Not 24/7]",
+    "tvg_id": "News24OnlineLivestream1.au@SD",
+    "logo": "https://i.imgur.com/yRni2rT.png",
+    "category": "News",
+    "url": "https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8"
+  },
+  {
+    "name": "News24 Online Livestream 2 (540p) [Not 24/7]",
+    "tvg_id": "News24OnlineLivestream2.au@SD",
+    "logo": "https://i.imgur.com/yRni2rT.png",
+    "category": "News",
+    "url": "https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8"
+  },
+  {
+    "name": "News24 Online Livestream 3 (540p) [Not 24/7]",
+    "tvg_id": "News24OnlineLivestream3.au@SD",
+    "logo": "https://i.imgur.com/yRni2rT.png",
+    "category": "News",
+    "url": "https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8"
   },
   {
     "name": "News24 Weather",
@@ -44636,7 +44713,7 @@
     "tvg_id": "NHLAntenaPlay.ro@SD",
     "logo": "https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png",
     "category": "Sports",
-    "url": "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8"
+    "url": "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8"
   },
   {
     "name": "NHL Network (1080p)",
@@ -45136,13 +45213,6 @@
     "url": "http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8"
   },
   {
-    "name": "Nicktoons Scandinavia (576p)",
-    "tvg_id": "NicktoonsScandinavia.nl@SD",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
-    "category": "Kids",
-    "url": "http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8"
-  },
-  {
     "name": "NicoyaTV (720p) [Not 24/7]",
     "tvg_id": "NicoyaTV.cr@SD",
     "logo": "https://i.imgur.com/Lj2jRn3.png",
@@ -45246,13 +45316,6 @@
     "logo": "https://i.imgur.com/7EngqUi.png",
     "category": "Kids",
     "url": "https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8"
-  },
-  {
-    "name": "Nippon TV",
-    "tvg_id": "NipponTV.jp@JOAXDTV",
-    "logo": "https://i.imgur.com/IxD8V5X.png",
-    "category": "General",
-    "url": "https://ntv5.mov3.co/hls/ntv.m3u8"
   },
   {
     "name": " like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Religious\",Nireekshana TV (576p)",
@@ -47360,6 +47423,13 @@
     "logo": "https://i.imgur.com/HXFNbuc.png",
     "category": "General",
     "url": "https://lb1-live-mv.v2h-cdn.com/hls/ffba/yogvfi/yogvfi.m3u8"
+  },
+  {
+    "name": " like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Entertainment\",One (Germany) HD (360p) [Geo-blocked]",
+    "tvg_id": "One.de@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/960px-One_2022.svg.png",
+    "category": "Entertainment",
+    "url": "https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8"
   },
   {
     "name": "One (Israel) (1080p)",
@@ -52185,18 +52255,11 @@
     "url": "https://cdn-s-playnow-live.pluscdn.pl/ch/1502600/308/dash/20a18c30/live.mpd"
   },
   {
-    "name": "Polsat Film HD",
-    "tvg_id": "PolsatFilm.pl@HD",
-    "logo": "https://i.imgur.com/wGH6shZ.png",
-    "category": "Movies",
-    "url": "http://92.63.196.180:8080/live/74173747597177/7vfxky4rjx3j/10208.m3u8?token=Q0FaWEpZFFsXAwNWUFMEBwJXAwMDVlpTBgVTVwEHAQNeWgoACVVXVQAVGEZGFUdTUl9qWwIVAlBSAQBdGENHQ10RbVBdEwxDAgANUAJVFxoRRlxfAxUCUU4RQA1QQwheTQ9eFRtUThVQRVoFWT5RU0VbVldEDVYUDl8cRlsPbVRdDlNXXRMMQwQVGEZcEkUUCVxAXgobGgMLR0IFQAQQClYWXlUVE1UOQFlAFkxDDxRjfhceRFJAFQddQw1bDxAKGg4BTAETGkNcRGsWUBJBRFZTWFcUFQJDUhEcRlkASm9bDFxXXFJCCFpZR0YPQwQUHxBYXQheTA4QbEANUEMIXk0PXkQ="
-  },
-  {
     "name": "Polsat Games HD (1080p)",
     "tvg_id": "PolsatGames.pl@HD",
     "logo": "https://i.imgur.com/OSCrBvh.png",
     "category": "Undefined",
-    "url": "http://92.63.196.180:8080/live/74173747597177/7vfxky4rjx3j/10209.m3u8?token=Q0FaWEpZFFsXAwNWUFMEBwJXAwMDVlpTBgVTVwEHAQNeWgoACVVXVQAVGEZGFUdTUl9qWwIVAlBSAQBdGENHQ10RbVBdEwxDAgANUAJVFxoRRlxfAxUCUU4RQA1QQwheTQ9eFRtUThVQRVoFWT5RU0VbVldEDVYUDl8cRlsPbVRdDlNXXRMMQwQVGEZcEkUUCVxAXgobGgMLR0IFQAQQClYWXlUVE1UOQFlAFkxDDxRjfhceRFJAFQddQw1bDxAKGg4BTAETGkNcRGsWUBJBRFZTWFcUFQJDUhEcRlkASm9bDFxXXFJCCFpZR0YPQwQUHxBYXQheTA4QbEANUEMIXk0PXkQ="
+    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F426276697"
   },
   {
     "name": "Polsat JimJam (576p)",
@@ -54936,6 +54999,13 @@
     "url": "https://pool.alter-media.hr:1936/live/myStream/playlist.m3u8?DVR="
   },
   {
+    "name": "Radio Ticino Channel (1080p)",
+    "tvg_id": "RadioTicinoChannel.ch@SD",
+    "logo": "https://i.imgur.com/aY715xZ.png",
+    "category": "Music",
+    "url": "https://radioticino.com/tv.m3u8"
+  },
+  {
     "name": "Radio Tropical (480p) [Not 24/7]",
     "tvg_id": "RadioTropical.pe@SD",
     "logo": "https://i.imgur.com/TBPVOBI.png",
@@ -55179,6 +55249,13 @@
     "logo": "https://i.imgur.com/B5FA62o.png",
     "category": "Kids",
     "url": "http://31.148.48.15/Radost_moya/index.m3u8"
+  },
+  {
+    "name": "Radyo Gunes (360p)",
+    "tvg_id": "RadyoGunes.tr@SD",
+    "logo": "https://www.radyogunes.com/radiodns/logos/gunes-fm-600x600.png",
+    "category": "Music",
+    "url": "https://hls.radyogunes.com/live-video/visual.m3u8"
   },
   {
     "name": " like Gecko) Chrome/147.0.0.0 Safari/537.36\" group-title=\"Undefined\",Raftaar Media (576p)",
@@ -55820,14 +55897,14 @@
   {
     "name": "Real America's Voice (1080p)",
     "tvg_id": "RealAmericasVoice.us@SD",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Logo_Real_America%27s_Voice.svg/960px-Logo_Real_America%27s_Voice.svg.png",
+    "logo": "https://i.imgur.com/C4w0eYC.png",
     "category": "News",
     "url": "https://stream.weathernationtv.com/RAVStirr_poekxujeisurekugzezyg/O1/playlistSCTE35.m3u8"
   },
   {
     "name": "Real America's Voice KPVM-LD (1080p)",
     "tvg_id": "RealAmericasVoice.us@KPVMLD",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Logo_Real_America%27s_Voice.svg/960px-Logo_Real_America%27s_Voice.svg.png",
+    "logo": "https://i.imgur.com/C4w0eYC.png",
     "category": "News",
     "url": "https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8"
   },
@@ -56222,6 +56299,13 @@
     "logo": "https://i.imgur.com/y9dqo3f.png",
     "category": "Undefined",
     "url": "http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8"
+  },
+  {
+    "name": "REDE SBC",
+    "tvg_id": "REDESBC.br@HD",
+    "logo": "https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg",
+    "category": "General;Movies;Series",
+    "url": "https://video01.brascast.com/rede1250/rede1250/playlist.m3u8"
   },
   {
     "name": "Rede Seculo 21 (720p)",
@@ -61362,13 +61446,6 @@
     "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8"
   },
   {
-    "name": "Sky Kids (720p)",
-    "tvg_id": "SkyKids.uk@SD",
-    "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png",
-    "category": "Kids",
-    "url": "http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8"
-  },
-  {
     "name": "Sky News",
     "tvg_id": "SkyNews.ie@SD",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png",
@@ -61402,27 +61479,6 @@
     "logo": "https://i.imgur.com/FjtzQQs.png",
     "category": "News",
     "url": "https://stream.skynewsarabia.com/vertical/vertical.m3u8"
-  },
-  {
-    "name": "Sky News Extra 1 (540p) [Not 24/7]",
-    "tvg_id": "SkyNewsExtra1.au@SD",
-    "logo": "https://i.imgur.com/ZsPb8nL.png",
-    "category": "News",
-    "url": "https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8"
-  },
-  {
-    "name": "Sky News Extra 2 (540p) [Not 24/7]",
-    "tvg_id": "SkyNewsExtra2.au@SD",
-    "logo": "https://i.imgur.com/ZsPb8nL.png",
-    "category": "News",
-    "url": "https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8"
-  },
-  {
-    "name": "Sky News Extra 3 (540p) [Not 24/7]",
-    "tvg_id": "SkyNewsExtra3.au@SD",
-    "logo": "https://i.imgur.com/ZsPb8nL.png",
-    "category": "News",
-    "url": "https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8"
   },
   {
     "name": "Sky News Urdu (720p)",
@@ -62790,6 +62846,13 @@
     "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport1-sk/live_fullhd"
   },
   {
+    "name": "Sport 1 (Ukraine) (576p)",
+    "tvg_id": "Sport1.ua@SD",
+    "logo": "https://i.imgur.com/Zjb8awW.png",
+    "category": "Sports",
+    "url": "http://edge02.cdn.omxx.net/live/ua/ua/unit/sport_1/index.m3u8"
+  },
+  {
     "name": " like Gecko) Chrome/124.0.0.0 Safari/537.36\" group-title=\"Sports\",Sport2",
     "tvg_id": "Sport2.cz@SD",
     "logo": "https://i.imgur.com/UxflVoU.png",
@@ -63014,11 +63077,25 @@
     "url": "https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8"
   },
   {
+    "name": " like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36\" group-title=\"Undefined\",SR Fernsehen HD (576p) [Geo-blocked]",
+    "tvg_id": "SRFernsehen.de@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/960px-SR_Fernsehen_Logo_2023.svg.png",
+    "category": "Undefined",
+    "url": "https://sr-live.ard-mcdn.de/sr/live/hls/de/master540p1600.m3u8"
+  },
+  {
     "name": "SRC TV (720p)",
     "tvg_id": "SRCTV.nl@SD",
     "logo": "https://i.imgur.com/VSSbjrM.png",
     "category": "General",
     "url": "http://highvolume155.streampartner.nl/adminsrc/adminsrc/playlist.m3u8"
+  },
+  {
+    "name": " like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Undefined\",SRF 1 (576p) [Geo-blocked]",
+    "tvg_id": "SRF1.ch@SD",
+    "logo": "https://i.imgur.com/xgml2Pl.png",
+    "category": "Undefined",
+    "url": "https://lsvs-srf1-d.akamaized.net/out/v1/lsvs/srf-1/cmaf-dash-widevine-l3/dash-master.mpd"
   },
   {
     "name": "SRF (1080p)",
@@ -63033,6 +63110,13 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Logo_SRF_info.svg/960px-Logo_SRF_info.svg.png",
     "category": "Undefined",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u8"
+  },
+  {
+    "name": " like Gecko) Chrome/158.0.0.0 Safari/537.36\" group-title=\"Undefined\",SRF zwei (576p) [Geo-blocked]",
+    "tvg_id": "SRFzwei.ch@SD",
+    "logo": "https://i.imgur.com/887SKjm.png",
+    "category": "Undefined",
+    "url": "https://lsvs-srfzwei-d.akamaized.net/out/v1/lsvs/srf-2/cmaf-dash-widevine-l3/dash-master.mpd"
   },
   {
     "name": "Sristi TV (1080p)",
@@ -64951,6 +65035,13 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png",
     "category": "Undefined",
     "url": "https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8"
+  },
+  {
+    "name": " Android 17; SM-S936B Build/CP2A.260605.016; wy) AppleWebkit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36\" group-title=\"Undefined\",SWR Fernsehen Rheinland-Pfalz HD (576p) [Geo-blocked]",
+    "tvg_id": "SWRFernsehenRheinlandPfalz.de@HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png",
+    "category": "Undefined",
+    "url": "https://mcdn.swr.de/swr/swrrpd/master540p-1600.m3u8"
   },
   {
     "name": "SX3 (1080p) [Geo-blocked]",
@@ -69188,13 +69279,6 @@
     "url": "https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8"
   },
   {
-    "name": " like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Entertainment\",TNT International SD (480p)",
-    "tvg_id": "TNTInternational.ru@SD",
-    "logo": "https://i.imgur.com/l0RGbRI.png",
-    "category": "Entertainment",
-    "url": "https://cdn4.skygo.mn/live/disk1/THT/HLSv3-FTA/THT.m3u8"
-  },
-  {
     "name": "TNT Kids TV (288p)",
     "tvg_id": "TNTKidsTV.ba@SD",
     "logo": "https://i.imgur.com/irTDbpn.png",
@@ -69251,6 +69335,13 @@
     "url": "http://168.196.127.137:6001/play/a095/index.m3u8"
   },
   {
+    "name": "TNT Series Latin America Mexico (720p)",
+    "tvg_id": "TNTSeriesLatinAmerica.us@Mexico",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png",
+    "category": "Series",
+    "url": "https://streaming.onnethn.com/TNT_SERIES/index.m3u8"
+  },
+  {
     "name": " like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\" group-title=\"Series\",TNT Series Latin America South",
     "tvg_id": "TNTSeriesLatinAmerica.us@South",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png",
@@ -69272,11 +69363,11 @@
     "url": "http://181.78.79.131:8000/play/a0q9"
   },
   {
-    "name": "TNT Sports Premium HD",
+    "name": "TNT Sports Premium HD (1080p)",
     "tvg_id": "TNTSportsPremium.cl@HD",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
     "category": "Sports",
-    "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8"
+    "url": "https://streaming.onnethn.com/TNT_SPORTS/index.m3u8"
   },
   {
     "name": "TNV-Planet (576p)",
@@ -69741,11 +69832,11 @@
     "url": "https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8"
   },
   {
-    "name": " like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Music\",Trace Christmas",
+    "name": " like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Music\",Trace Christmas (1080p)",
     "tvg_id": "TraceChristmas.fr@SD",
     "logo": "https://upload.wikimedia.org/wikipedia/fr/1/1c/Tracechristmas2022.png",
     "category": "Music",
-    "url": "https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS/index.m3u8"
+    "url": "https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS_hd/index.m3u8"
   },
   {
     "name": " like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Music;Religious\",Trace Gospel (1080p)",
@@ -69981,7 +70072,7 @@
   {
     "name": "Travel Channel (United States) (1080p)",
     "tvg_id": "TravelChannel.us@East",
-    "logo": "https://i.imgur.com/RmHGeP1.png",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2018_Travel_Channel_logo.svg/1920px-2018_Travel_Channel_logo.svg.png",
     "category": "Travel",
     "url": "http://edge02.cdn.omxx.net/live/en/us/unit/travel_channel/index.m3u8"
   },
@@ -70497,11 +70588,11 @@
     "url": "http://162.19.247.76:22222/live/taishi/index.m3u8"
   },
   {
-    "name": "TTV News",
+    "name": "TTV News [Not 24/7]",
     "tvg_id": "TTVNews.tw@SD",
     "logo": "https://i.imgur.com/AfkK0gv.png",
     "category": "News",
-    "url": "https://live.wcetv.com/hls/master-ttvnews.m3u8"
+    "url": "https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8"
   },
   {
     "name": "Tu TV (720p)",
@@ -75082,13 +75173,6 @@
     "url": "http://89.38.8.130:39443"
   },
   {
-    "name": "TVSN Beauty (1080p)",
-    "tvg_id": "TVSNBeauty.au@SD",
-    "logo": "https://i.imgur.com/lmoAFm3.png",
-    "category": "Shop",
-    "url": "https://live-tvsn.simplestreamcdn.com/live12/tvsnbeauty/bitrate1.isml/.m3u8"
-  },
-  {
     "name": "TVT (Poland) (720p)",
     "tvg_id": "TVT.pl@SD",
     "logo": "https://i.imgur.com/oZyeUzG.png",
@@ -75619,6 +75703,13 @@
     "logo": "https://i.imgur.com/kSJZjDL.png",
     "category": "Kids",
     "url": "http://31.148.48.15/Detskiy/index.m3u8"
+  },
+  {
+    "name": "UniMas Central (720p)",
+    "tvg_id": "UniMas.us@Central",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png",
+    "category": "General",
+    "url": "https://streaming.onnethn.com/UNIMAS/index.m3u8"
   },
   {
     "name": "UniMas KFTR-DT (1080p) [Geo-blocked]",
@@ -76228,6 +76319,20 @@
     "logo": "https://i.imgur.com/IXWuXB0.png",
     "category": "Series",
     "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8"
+  },
+  {
+    "name": "V Sport Extra (1080p)",
+    "tvg_id": "VSportExtra.se@SD",
+    "logo": "https://i.imgur.com/xwdHxtk.png",
+    "category": "Sports",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8"
+  },
+  {
+    "name": "V Sport Football (720p)",
+    "tvg_id": "VSportFootball.se@SD",
+    "logo": "https://i.imgur.com/8zupSOw.png",
+    "category": "Sports",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8"
   },
   {
     "name": "V Sport Golf (540p)",
@@ -76986,6 +77091,13 @@
     "url": "http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8"
   },
   {
+    "name": "Viasat Explore (Romania) (576i)",
+    "tvg_id": "ViasatExplore.ro@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg",
+    "category": "Documentary",
+    "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vexplr/usergenrnd7ke5lgt.m3u8"
+  },
+  {
     "name": "Viasat Explore (Ukraine) (576p)",
     "tvg_id": "ViasatExplore.ua@SD",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/f/f9/Viasat_Explore_2026_II.svg/revision/latest?cb=20260515082447",
@@ -77019,6 +77131,13 @@
     "logo": "https://i.imgur.com/wRP9XA7.png",
     "category": "Documentary",
     "url": "http://193.33.39.108:9007/play/a00p"
+  },
+  {
+    "name": "Viasat History (Romania) (576i)",
+    "tvg_id": "ViasatHistory.ro@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
+    "category": "Documentary",
+    "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8"
   },
   {
     "name": "Viasat Kino (Romania) (576i)",
@@ -77089,6 +77208,13 @@
     "logo": "https://i.imgur.com/ousRqqD.png",
     "category": "Documentary",
     "url": "http://193.33.39.108:9000/play/a05r"
+  },
+  {
+    "name": "Viasat Nature (Romania) (576i)",
+    "tvg_id": "ViasatNature.ro@SD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",
+    "category": "Documentary",
+    "url": "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8"
   },
   {
     "name": "viaTelePaese (720p)",
@@ -79968,11 +80094,25 @@
     "url": "https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8"
   },
   {
+    "name": "Zee Alwan Egypt (576p)",
+    "tvg_id": "ZeeAlwan.ae@Egypt",
+    "logo": "https://i.imgur.com/OLuCox7.png",
+    "category": "Entertainment;Series",
+    "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8"
+  },
+  {
     "name": "Zee Bangla HD (720p)",
     "tvg_id": "ZeeBangla.in@HD",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png",
     "category": "Entertainment",
     "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8"
+  },
+  {
+    "name": "Zee Bangla Sonar (576p)",
+    "tvg_id": "ZeeBanglaSonar.in@SD",
+    "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00287G7K.png?lock=720x540",
+    "category": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_bangla_cinema/index.m3u8"
   },
   {
     "name": "Zee Bharat (720p)",
@@ -79987,6 +80127,13 @@
     "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00230Y44.png?lock=720x540",
     "category": "News",
     "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBiharJharkhand.m3u8"
+  },
+  {
+    "name": "Zee Bollywood (576p)",
+    "tvg_id": "ZeeBollywood.in@SD",
+    "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0022T6DM.png?lock=720x540",
+    "category": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_bollywood/index.m3u8"
   },
   {
     "name": "Zee Business (1080p)",
@@ -80008,6 +80155,13 @@
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
     "category": "Movies",
     "url": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8"
+  },
+  {
+    "name": "Zee Classic (576p)",
+    "tvg_id": "ZeeClassic.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CLASSIC/images/LOGO_HD/LOGO_HD_image.png",
+    "category": "Classic",
+    "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_classic/index.m3u8"
   },
   {
     "name": "Zee Comedy Nation (1080p)",
@@ -80115,6 +80269,13 @@
     "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8"
   },
   {
+    "name": "Zee Talkies (1080p)",
+    "tvg_id": "ZeeTalkies.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TALKIES/images/LOGO_HD/LOGO_HD_image.png",
+    "category": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_talkies/index.m3u8"
+  },
+  {
     "name": "Zee Telugu HD (576p)",
     "tvg_id": "ZeeTelugu.in@HD",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TELUGU/images/LOGO_HD/LOGO_HD_image.png",
@@ -80127,6 +80288,13 @@
     "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0023178R.png?lock=720x540",
     "category": "News",
     "url": "https://d116gfrn8orazi.cloudfront.net/index.m3u8?akes=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjcxOTc5NzJ9.O4qmdMPbHwKrCg6hFXvD70vjSPWKQd0a7NrjmFdeMB8"
+  },
+  {
+    "name": "Zee TV (576p)",
+    "tvg_id": "ZeeTV.in@SD",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TV/images/LOGO_HD/LOGO_HD_image.png",
+    "category": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_tv/index.m3u8"
   },
   {
     "name": "Zee TV Asia Pacific (720p)",
